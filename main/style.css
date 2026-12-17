@@ -13,6 +13,13 @@ header nav {
 }
 
 .titre {
-	display: flex;
-	margin-right: auto;
+	display: inline-flex;
+	align-items: center;
+	padding: 0.6rem 1rem;
+}
+
+.titre h2 {
+	display: block;
+	width: 28px;
+	height: auto;
 }
