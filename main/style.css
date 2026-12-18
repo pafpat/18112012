@@ -18,10 +18,11 @@ header nav {
 	align-items: center;
 	margin-right: auto;
 	margin-left: 15px;
+	padding: 1rem;
 }
 
 .titre img {
 	display: block;
-	width: 28px;
-	height: auto;
+	width: auto;
+	height: 15px;
 }
