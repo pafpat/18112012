@@ -9,6 +9,7 @@ header {
 header nav {
 	display: flex;
 	margin-left: auto;
+	margin-right: 15px;
 	gap: 0.6rem
 }
 
@@ -16,6 +17,7 @@ header nav {
 	display: inline-flex;
 	align-items: center;
 	margin-right: auto;
+	margin-left: 15px;
 }
 
 .titre h2 {
